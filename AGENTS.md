@@ -4,6 +4,8 @@
 
 .NET program that collects humor content, removes duplicates and publishes it by per-site rules. Start with [docs/architecture.md](docs/architecture.md).
 
+Project documents are written in Korean.
+
 ## Build and test
 
 Requires the .NET 10 SDK.
